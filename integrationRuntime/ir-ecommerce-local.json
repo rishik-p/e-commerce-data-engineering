@@ -1,0 +1,6 @@
+{
+	"name": "ir-ecommerce-local",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
