@@ -1,0 +1,16 @@
+{
+	"name": "ecommerce-prjct-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "23806116-2326-47fe-92a3-373f371e1a66",
+		"tenantId": "8112748e-aff5-430a-9a6f-0b00abd014bf"
+	}
+}
